@@ -1,0 +1,14 @@
+{
+  "description": "BM25(body) + knn, l2",
+  "phase_results_processors": [
+    {
+      "normalization-processor": {
+        "normalization": { "technique": "l2" },
+        "combination": {
+          "technique": "arithmetic_mean",
+          "parameters": { "weights": [ 0.5, 0.5 ] }
+        }
+      }
+    }
+  ]
+}

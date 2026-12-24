@@ -1,0 +1,14 @@
+{
+  "description": "BM25(body) + knn, min_max",
+  "phase_results_processors": [
+    {
+      "normalization-processor": {
+        "normalization": { "technique": "min_max" },
+        "combination": {
+          "technique": "arithmetic_mean",
+          "parameters": { "weights": [ 0.5, 0.5 ] }
+        }
+      }
+    }
+  ]
+}
